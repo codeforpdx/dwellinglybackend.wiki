@@ -29,6 +29,6 @@ The backend is being built with Python and the frontend is in React.
 Want to code with us? Start [here](https://github.com/codeforpdx/dwellingly-app).
 
 ### About Us
-* [Code for PDX](https://codeforpdx.org/) - [Meetup Info](https://www.meetup.com/Code-for-PDX/)
+* [Code for PDX](https://www.codeforpdx.org/) - [Meetup Info](https://www.meetup.com/Code-for-PDX/)
 * [Code for America](https://brigade.codeforamerica.org/)
 * [JOIN Organization](https://joinpdx.org/)
